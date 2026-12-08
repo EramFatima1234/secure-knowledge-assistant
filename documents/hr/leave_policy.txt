@@ -1,0 +1,30 @@
+# Company Leave Policy
+
+Document ID: HR-001
+Department: HR
+Version: 1.0
+Last Updated: 01 December 2026
+
+## 1. Annual Leave
+
+Full-time employees are entitled to 18 days of paid annual leave per calendar year.
+
+Employees should submit leave requests at least 5 working days in advance.
+
+## 2. Casual Leave
+
+Employees are entitled to 12 days of casual leave per calendar year.
+
+Casual leave can be used for personal reasons or unexpected situations.
+
+## 3. Sick Leave
+
+Employees are entitled to 10 days of sick leave per calendar year.
+
+For sick leave exceeding 2 consecutive working days, employees may be required to provide a medical certificate.
+
+## 4. Leave Approval
+
+All leave requests must be submitted through the company's employee portal.
+
+Leave approval is subject to manager approval and business requirements.

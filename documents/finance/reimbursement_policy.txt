@@ -1,0 +1,34 @@
+# Company Reimbursement Policy
+
+Document ID: FIN-001
+Department: Finance
+Version: 1.0
+Last Updated: 01 December 2026
+
+## 1. Eligibility
+
+All full-time employees are eligible to claim reimbursement for approved business-related expenses.
+
+## 2. Travel Expenses
+
+Employees can claim reimbursement for approved business travel, including transportation, accommodation and meals.
+
+All travel expenses must be approved by the reporting manager.
+
+## 3. Food Expenses
+
+Employees can claim meal expenses up to INR 500 per day during approved business travel.
+
+Original bills or digital receipts must be submitted.
+
+## 4. Reimbursement Process
+
+Employees must submit reimbursement claims through the company expense portal.
+
+Claims should be submitted within 15 days of the expense.
+
+## 5. Approval
+
+All reimbursement claims are reviewed by the Finance team.
+
+Incomplete claims or claims without valid receipts may be rejected.

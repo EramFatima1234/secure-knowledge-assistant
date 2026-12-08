@@ -1,0 +1,32 @@
+# Engineering Deployment Guidelines
+
+Document ID: ENG-001
+Department: Engineering
+Version: 1.0
+Last Updated: 01 December 2026
+
+## 1. Code Review
+
+Every code change must be reviewed by at least one other engineer before merging into the main branch.
+
+## 2. Testing
+
+All changes must pass automated tests before they can be deployed.
+
+Developers are responsible for checking that their changes do not break existing functionality.
+
+## 3. Deployment Approval
+
+Production deployments require approval from the engineering team lead.
+
+## 4. Deployment Schedule
+
+Production deployments should normally happen during approved release windows.
+
+Emergency deployments require explicit approval from the engineering team lead.
+
+## 5. Rollback
+
+Every production deployment must have a rollback plan.
+
+If a deployment causes a critical issue, the engineering team must restore the previous stable version.

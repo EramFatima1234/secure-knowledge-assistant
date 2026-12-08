@@ -1,0 +1,33 @@
+
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: secure-knowledge-api
+    env_file:
+      - .env
+    ports:
+      - "8001:8000"
+    volumes:
+      - ./data:/app/data
+    restart: unless-stopped
+
+  mcp:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: secure-knowledge-mcp
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
+    command:
+      - uv
+      - run
+      - --no-sync
+      - python
+      - -m
+      - src.mcp_server
+    stdin_open: true
+    tty: true
