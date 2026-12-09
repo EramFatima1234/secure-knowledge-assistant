@@ -133,7 +133,8 @@ def ask_knowledge_graph(question: str, user_team: str) -> dict:
     allowed_teams = {
         "hr",
         "finance",
-        "general"
+        "general",
+        "admin"
     }
 
     if user_team not in allowed_teams:

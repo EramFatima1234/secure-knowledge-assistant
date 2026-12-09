@@ -68,6 +68,9 @@ API_KEYS = [
     (os.getenv("HR_API_KEY"), "hr"),
     (os.getenv("FINANCE_API_KEY"), "finance"),
     (os.getenv("GENERAL_API_KEY"), "general"),
+    # Administrator is listed last so that, if a key value is ever
+    # duplicated by mistake, the less-privileged team wins.
+    (os.getenv("ADMIN_API_KEY"), "admin"),
 ]
 
 api_key_header = APIKeyHeader(
@@ -110,7 +113,8 @@ def get_authenticated_team(
 ALLOWED_TEAMS = {
     "hr": ["hr", "all"],
     "finance": ["finance", "all"],
-    "general": ["all"]
+    "general": ["all"],
+    "admin": ["hr", "finance", "all"],
 }
 
 DOCUMENT_NOT_FOUND = "Document section not found"
@@ -330,7 +334,8 @@ def list_sources(
                     "doc_id": doc_id,
                     "team": metadata["team"],
                     "version": metadata["version"],
-                    "source": metadata["source"]
+                    "source": metadata["source"],
+                    "date": metadata.get("date", "")
                 }
 
         documents = sorted(

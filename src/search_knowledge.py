@@ -20,7 +20,8 @@ def get_allowed_teams(user_team):
     allowed_teams = {
         "hr": ["hr", "all"],
         "finance": ["finance", "all"],
-        "general": ["all"]
+        "general": ["all"],
+        "admin": ["hr", "finance", "all"]
     }
 
     team = user_team.lower()

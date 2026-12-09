@@ -62,12 +62,15 @@ API_KEYS = [
     (os.getenv("HR_API_KEY"), "hr"),
     (os.getenv("FINANCE_API_KEY"), "finance"),
     (os.getenv("GENERAL_API_KEY"), "general"),
+    # Listed last so a duplicated key value resolves to the lower privilege.
+    (os.getenv("ADMIN_API_KEY"), "admin"),
 ]
 
 ALLOWED_TEAMS = {
     "hr": ["hr", "all"],
     "finance": ["finance", "all"],
     "general": ["all"],
+    "admin": ["hr", "finance", "all"],
 }
 
 
@@ -240,6 +243,7 @@ def list_sources() -> dict:
                     "team": metadata["team"],
                     "version": metadata["version"],
                     "source": metadata["source"],
+                    "date": metadata.get("date", ""),
                 }
 
         documents = sorted(
